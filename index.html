@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To My ❤️ 💕</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hearts" id="hearts"></div>
+
+    <audio id="bgm" loop preload="auto">
+      <!-- Royalty-free romantic piano: "Love Spell" by David Fesliyan -->
+      <source src="./assets/audio/hay.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Page 1: Intro + Love confession -->
+    <div class="page active" id="page1">
+      <div class="container">
+        <h1>Happy Valentine's Day<span class="small-heart"> ❤️</span></h1>
+        <img
+          src="./assets/img/us.jpg"
+          alt="Valentine's Day"
+          style="
+            width: 86%;
+            max-width: 320px;
+            border-radius: 16px;
+            margin: 1.4em auto 1em;
+            display: block;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+          "
+        />
+
+        <div class="message" id="msg1">
+          To the girl who still makes my<br />
+          heart race every time she smiles…
+        </div>
+
+        <button class="heart-btn" id="heart">💗</button>
+        <div class="music-note">tap the heart to start our song ♪</div>
+
+        <div class="message hidden" id="msg2">
+          Every day with you feels like<br />
+          <span style="color: #c2185b">Valentine's Day</span><br />
+          …but today I get to say it extra loud:
+        </div>
+
+        <div
+          class="message hidden"
+          id="final"
+          style="font-size: 1.8rem; color: #880e4f; font-weight: 600"
+        >
+          I LOVE YOU<br />so much
+          <div style="font-size: 1.2rem; margin-top: 1em">
+            Chellce Lourien B. Aregado - Lavides
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Page 2: Will you be my Valentine? -->
+    <div class="page" id="page2">
+      <div>
+        <h1 style="font-size: 2.8rem">
+          Would you be my Valentine? <span class="small-heart">💕</span>
+        </h1>
+        <div style="margin: 2em 0; position: relative">
+          <button class="btn yes" id="yesBtn">Yes 💕</button>
+          <button class="btn no" id="noBtn">No 😢</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery (hidden until Yes) -->
+    <div class="page" id="galleryPage">
+      <h1>Our Moments ♡</h1>
+      <div class="gallery" id="gallery">
+        <!-- Replace these with YOUR photos if you want! Just use direct image links -->
+        <img src="./assets/img/1.jpg" />
+        <img src="./assets/img/2.jpg" />
+        <img src="./assets/img/3.jpg" />
+        <img src="./assets/img/4.jpg" />
+        <img src="./assets/img/5.jpg" />
+        <img src="./assets/img/6.jpg" />
+        <img src="./assets/img/7.jpg" />
+      </div>
+      <!-- <div class="gallery-controls">
+        <button class="gallery-btn" id="prev">←</button>
+        <button class="gallery-btn" id="next">→</button>
+      </div> -->
+      <p style="margin-top: 1em; color: #e91e63">
+        Swipe or use arrows to see more ♡
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
